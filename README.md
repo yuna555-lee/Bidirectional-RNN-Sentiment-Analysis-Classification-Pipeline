@@ -1,2 +1,2 @@
-# nndl
-Bidirectional RNN &amp; Sentiment Analysis Classification Pipeline
+# Bidirectional RNN & Sentiment Analysis Classification Pipeline
+nndl
